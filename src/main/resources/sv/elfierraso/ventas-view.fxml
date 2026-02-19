@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane fx:id="root"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="sv.elfierraso.controller.VentaController"
+            prefWidth="900" prefHeight="600">
+    <center>
+        <VBox spacing="15" style="-fx-padding:15;">
+
+            <GridPane hgap="10" vgap="10">
+
+                <Label text="Producto:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtProducto" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Cantidad:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtCantidad" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Total:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtTotal" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Fecha:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtFecha" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            </GridPane>
+
+            <HBox spacing="10">
+                <Button fx:id="btnAgregar" text="Crear Venta" onAction="#onAgregar"/>
+                <Button fx:id="btnActualizar" text="Actualizar Venta" onAction="#onActualizar"/>
+                <Button fx:id="btnEliminar" text="Eliminar Venta" onAction="#onEliminar"/>
+                <Button fx:id="btnRefresh" text="Refrescar" onAction="#onRefresh"/>
+                <ProgressIndicator fx:id="loading" visible="false" prefWidth="24" prefHeight="24"/>
+            </HBox>
+
+            <!-- TABLA -->
+            <TableView fx:id="tablaVentas" prefHeight="400">
+
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="80"/>
+                    <TableColumn fx:id="colProducto" text="Producto" prefWidth="220"/>
+                    <TableColumn fx:id="colCantidad" text="Cantidad" prefWidth="120"/>
+                    <TableColumn fx:id="colTotal" text="Total" prefWidth="120"/>
+                    <TableColumn fx:id="colFecha" text="Fecha" prefWidth="200"/>
+                </columns>
+
+            </TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

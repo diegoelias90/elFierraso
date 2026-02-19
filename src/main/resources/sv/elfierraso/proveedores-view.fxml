@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="sv.elfierraso.controller.ProveedoresController"
+      spacing="10" alignment="CENTER">
+
+    <TableView fx:id="tabla" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="colId" text="ID"/>
+            <TableColumn fx:id="colNombre" text="Nombre"/>
+            <TableColumn fx:id="colTelefono" text="Teléfono"/>
+            <TableColumn fx:id="colEmail" text="Email"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="5">
+        <TextField fx:id="txtNombre" promptText="Nombre"/>
+        <TextField fx:id="txtTelefono" promptText="Teléfono"/>
+        <TextField fx:id="txtEmail" promptText="Email"/>
+        <TextField fx:id="txtImagen" promptText="URL Imagen"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button text="Agregar" onAction="#agregar"/>
+        <Button text="Eliminar" onAction="#eliminar"/>
+    </HBox>
+
+</VBox>

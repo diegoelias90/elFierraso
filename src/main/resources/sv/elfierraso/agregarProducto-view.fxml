@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="sv.elfierraso.controller.AgregarProductoController"
+      spacing="8" padding="12" alignment="TOP_LEFT" prefWidth="420">
+
+    <Label text="Nombre"/>
+    <TextField fx:id="txtNombre"/>
+
+    <HBox spacing="8">
+        <VBox spacing="4">
+            <Label text="Precio"/>
+            <TextField fx:id="txtPrecio"/>
+        </VBox>
+        <VBox spacing="4">
+            <Label text="Stock"/>
+            <TextField fx:id="txtStock"/>
+        </VBox>
+    </HBox>
+
+    <Label text="URL Imagen"/>
+    <TextField fx:id="txtUrlImagen"/>
+
+    <Label text="ID Proveedor"/>
+    <TextField fx:id="txtIdProveedor"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <ProgressIndicator fx:id="loading" visible="false" prefWidth="24" prefHeight="24"/>
+        <Button fx:id="btnGuardar" text="Guardar"/>
+        <Button fx:id="btnCancelar" text="Cancelar"/>
+    </HBox>
+
+</VBox>
